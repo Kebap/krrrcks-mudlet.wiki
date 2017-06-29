@@ -92,31 +92,32 @@ Noch nicht weiter betrachtet. Derzeit existiert kein Befehl, um Scripts Objekte 
             </Alias>
 
 ### LUA
-	code_type = "alias"
-	code_name = "Haus betreten"
-	code_group = "Krrrcks: Kleinkram"
-	code_regex = "^#haus(.*)$"
-	code_string = [[-- 
-	-- Mit "#haus<name>" ein Seherhaus aufschliessen und betreten; 
-	-- wird der Name weggelassen, wird automatisch ME.name angehaengt.
-	--
+    code_type = "alias"
+    code_name = "Haus betreten"
+    code_group = "Krrrcks: Kleinkram"
+    code_regex = "^#haus(.*)$"
+    code_string = [[-- 
+    -- Mit "#haus<name>" ein Seherhaus aufschliessen und betreten; 
+    -- wird der Name weggelassen, wird automatisch ME.name angehaengt.
+    --
+    
+    local wessen = matches[2] 
+    
+    if wessen == "" then wessen = ME.name end
+    
+    if wessen then
+        send("schliesse haus von " .. wessen .. " auf")
+        send("oeffne haus von " .. wessen)
+        send("betrete haus von " .. wessen)
+        send("schliesse haus")
+        send("schliesse haus ab")
+    end
+    ]]
+    
+    if exists(code_name, code_type) == 0 then
+        permAlias(code_name, code_group, code_regex, code_string)
+    end
 
-	local wessen = matches[2] 
-
-	if wessen == "" then wessen = ME.name end
-
-	if wessen then
-	    send("schliesse haus von " .. wessen .. " auf")
-	    send("oeffne haus von " .. wessen)
-	    send("betrete haus von " .. wessen)
-	    send("schliesse haus")
-	    send("schliesse haus ab")
-	end
-	]]
-
-	if exists(code_name, code_type) == 0 then
-	    permAlias(code_name, code_group, code_regex, code_string)
-	end
 
 ## 4 Alias - Umlaute
 ## XML
