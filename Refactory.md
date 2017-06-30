@@ -2,7 +2,7 @@ Siehe auch [Issue #29](https://github.com/Kebap/krrrcks-mudlet/issues/29)
 
 ## TriggerPackage
 
-Noch nicht weiter betrachtet. Benötigt vermutlich einige Umstellungen im Code. Derzeit kann nur Trigger mit 1 Regex oder 1 Substring Pattern erstellt werden. Wir haben viele Trigger mit mehreren Patterns.
+Wird als nächstes betrachtet. Benötigt vermutlich einige Umstellungen im Code. Mit PermRegexTrigger können wohl auch mehrere Patterns eingefügt werden, Substring in Regex umwandeln scheint auch halbwegs leicht machbar.
 
 ## ScriptPackage
 
