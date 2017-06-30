@@ -1,5 +1,8 @@
 Siehe auch [Issue #29](https://github.com/Kebap/krrrcks-mudlet/issues/29)
 
+Tools:
+* HTML entity encoder/decoder - https://mothereff.in/html-entities - encodierten Text unten einfügen, oben erscheint decodierter Text.
+
 ## TriggerPackage
 
 Wird als nächstes betrachtet. Benötigt vermutlich einige Umstellungen im Code. Mit PermRegexTrigger können wohl auch mehrere Patterns eingefügt werden, Substring in Regex umwandeln scheint auch halbwegs leicht machbar.
